@@ -12,69 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Virly =====
-[1]Virly       |18:38:04 | 01-12-2026| login OK @virlyairina | score=3730 rank=2140
-[1]Virly       |18:38:04 | 01-12-2026| serverTime=2026-12-01T18:38:04.000Z local=2026-12-01T18:38:04.496Z
+[1]Virly       |23:53:33 | 02-12-2026| login OK @virlyairina | score=3920 rank=1621
+[1]Virly       |23:53:33 | 02-12-2026| serverTime=2026-12-02T23:53:33.000Z local=2026-12-02T23:53:33.682Z
 --> [1]Virly menjalankan: Claim Daily
-[1]Virly       |18:38:06 | 01-12-2026| daily: OK +10 poin score=3740
---> [1]Virly menjalankan: Auto All Tasks (18 pending)
-[1]Virly       |18:38:07 | 01-12-2026| [1/18] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834352605036329
-[1]Virly       |18:38:07 | 01-12-2026| delay 10s...
-[1]Virly       |18:38:18 | 01-12-2026| [2/18] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834279407634447
-[1]Virly       |18:38:18 | 01-12-2026| delay 10s...
-[1]Virly       |18:38:31 | 01-12-2026| [3/18] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834188383762058
-[1]Virly       |18:38:31 | 01-12-2026| delay 10s...
-[1]Virly       |18:38:43 | 01-12-2026| [4/18] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834219104215237
-[1]Virly       |18:38:43 | 01-12-2026| delay 10s...
-[1]Virly       |18:38:54 | 01-12-2026| [5/18] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834461899827337
-[1]Virly       |18:38:54 | 01-12-2026| delay 10s...
-[1]Virly       |18:39:06 | 01-12-2026| [6/18] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834404520192661
-[1]Virly       |18:39:06 | 01-12-2026| delay 10s...
-[1]Virly       |18:39:17 | 01-12-2026| [7/18] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834551203721284
-[1]Virly       |18:39:17 | 01-12-2026| delay 10s...
-[1]Virly       |18:39:29 | 01-12-2026| [8/18] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834486345266722
-[1]Virly       |18:39:29 | 01-12-2026| delay 10s...
-[1]Virly       |18:39:40 | 01-12-2026| [9/18] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834718625713298
-[1]Virly       |18:39:40 | 01-12-2026| delay 10s...
-[1]Virly       |18:39:52 | 01-12-2026| [10/18] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834607746285576
-[1]Virly       |18:39:52 | 01-12-2026| delay 10s...
-[1]Virly       |18:40:04 | 01-12-2026| [11/18] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834820669094047
-[1]Virly       |18:40:04 | 01-12-2026| delay 10s...
-[1]Virly       |18:40:16 | 01-12-2026| [12/18] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834790972932698
-[1]Virly       |18:40:16 | 01-12-2026| delay 10s...
-[1]Virly       |18:40:33 | 01-12-2026| [13/18] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834696893499355
-[1]Virly       |18:40:33 | 01-12-2026| delay 10s...
-[1]Virly       |18:40:44 | 01-12-2026| [14/18] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834788716339971
-[1]Virly       |18:40:44 | 01-12-2026| delay 10s...
-[1]Virly       |18:40:55 | 01-12-2026| [15/18] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834895564454337
-[1]Virly       |18:40:55 | 01-12-2026| delay 10s...
-[1]Virly       |18:41:07 | 01-12-2026| [16/18] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834884617868163
-[1]Virly       |18:41:07 | 01-12-2026| delay 10s...
-[1]Virly       |18:41:18 | 01-12-2026| [17/18] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127834995550661972
-[1]Virly       |18:41:18 | 01-12-2026| delay 10s...
-[1]Virly       |18:41:30 | 01-12-2026| [18/18] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/virlyairina/status/2127835190245723785
-[1]Virly       |18:41:30 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Virly       |18:41:31 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/virlyairina/status/2127834886770125271
+[1]Virly       |23:53:35 | 02-12-2026| daily: OK +10 poin score=3930
+--> [1]Virly menjalankan: Auto All Tasks (10 pending)
+[1]Virly       |23:53:37 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276093138022384
+[1]Virly       |23:53:37 | 02-12-2026| delay 10s...
+[1]Virly       |23:53:49 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128275977035618188
+[1]Virly       |23:53:49 | 02-12-2026| delay 10s...
+[1]Virly       |23:54:01 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276102359665126
+[1]Virly       |23:54:01 | 02-12-2026| delay 10s...
+[1]Virly       |23:54:13 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276098731758564
+[1]Virly       |23:54:13 | 02-12-2026| delay 10s...
+[1]Virly       |23:54:24 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276134152114989
+[1]Virly       |23:54:24 | 02-12-2026| delay 10s...
+[1]Virly       |23:54:37 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276221314683122
+[1]Virly       |23:54:37 | 02-12-2026| delay 10s...
+[1]Virly       |23:54:48 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276144093070404
+[1]Virly       |23:54:48 | 02-12-2026| delay 10s...
+[1]Virly       |23:55:00 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276296779172257
+[1]Virly       |23:55:00 | 02-12-2026| delay 10s...
+[1]Virly       |23:55:12 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276462995171075
+[1]Virly       |23:55:12 | 02-12-2026| delay 10s...
+[1]Virly       |23:55:24 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/virlyairina/status/2128276604812271356
+[1]Virly       |23:55:24 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Virly       |23:55:25 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/virlyairina/status/2128276331111129227
 --> [1]Virly menjalankan: Watch Anime
-[1]Virly       |18:41:32 | 01-12-2026| watch: semua video sudah completed
+[1]Virly       |23:55:26 | 02-12-2026| watch: semua video sudah completed
 --> [1]Virly menjalankan: Read Article
-[1]Virly       |18:41:33 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Virly       |18:41:34 | 01-12-2026| mint eligibility: {"userId":"1772028394500493312","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@virlyairina","status":"submitted","revision":"4239ae46-b6d7-4ffc-aadc-ed1da873d2
-[1]Virly       |18:41:34 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Virly       |23:55:27 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Virly       |23:55:28 | 02-12-2026| mint eligibility: {"userId":"1772028394500493312","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@virlyairina","status":"submitted","revision":"4239ae46-b6d7-4ffc-aadc-ed1da873d2
+[1]Virly       |23:55:28 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Virly menjalankan: Quiz Anime
 --> [1]Virly menjalankan: Music Missions (realtime, bisa lama!)
-[1]Virly       |18:41:35 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Virly       |18:41:35 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Virly       |18:41:35 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Virly       |18:41:35 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Virly       |23:55:30 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Virly       |23:55:30 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Virly       |23:55:30 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Virly       |23:55:30 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virly menjalankan: Claim Missions
-[1]Virly       |18:41:36 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Virly       |18:41:36 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Virly       |18:41:36 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Virly       |23:55:31 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Virly       |23:55:31 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Virly       |23:55:31 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virly menjalankan: Check Eligibility
 
 --- eligibility [1]Virly ---
-  @virlyairina | score=3730 rank=2140
-  tasks    [####----------------] 4/22
+  @virlyairina | score=3920 rank=1621
+  tasks    [##########----------] 11/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -85,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Virly menjalankan: Read Manga
-[1]Virly       |18:41:38 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Virly       |23:55:33 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Virly menjalankan: Get Gift
-[1]Virly       |18:41:40 | 01-12-2026| gift: 3/12 belum diterima
-[1]Virly       |18:41:41 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Virly       |18:41:44 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Virly       |18:41:46 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virly       |23:55:36 | 02-12-2026| gift: 3/12 belum diterima
+[1]Virly       |23:55:36 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virly       |23:55:39 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virly       |23:55:42 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Virly menjalankan: Setup Profile
-[1]Virly       |18:41:49 | 01-12-2026| profile: bio="https://x.com/virlyairina" fav=kagura rewardAt=1791707973
-[1]Virly       |18:41:49 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Virly       |23:55:44 | 02-12-2026| profile: bio="https://x.com/virlyairina" fav=kagura rewardAt=1791707973
+[1]Virly       |23:55:44 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Virly menjalankan: Bind Wallet
-[1]Virly       |18:41:49 | 01-12-2026| wallet: sudah terikat A98e9F53sW... (solana)
+[1]Virly       |23:55:45 | 02-12-2026| wallet: sudah terikat A98e9F53sW... (solana)
 
 == RINGKASAN ==
-- Virly: daily=claimed | tasks OK 19/19 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Virly: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
